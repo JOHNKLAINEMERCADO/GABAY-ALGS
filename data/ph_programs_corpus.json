@@ -1,6 +1,6 @@
 [
   {
-    "id": "batangas_ebd_health_card",
+    "id": 1,
     "governance_level": "City LGU (Batangas City)",
     "name": "EBD Health Card Program (Endorsement to Accredited Hospitals & Clinics)",
     "office_name": "Mayor's Action Center (MAC) & EBD Health Card Program",
@@ -27,7 +27,7 @@
     }
   },
   {
-    "id": "batangas_mac_hospital_chemo_dialysis",
+    "id": 2,
     "governance_level": "City LGU (Batangas City)",
     "name": "Medical Assistance for Hospital Bill, Chemotherapy & Hemodialysis",
     "office_name": "Mayor's Action Center (MAC) & City Mayor's Office",
@@ -56,7 +56,7 @@
     }
   },
   {
-    "id": "batangas_mayor_endorsement",
+    "id": 3,
     "governance_level": "City LGU (Batangas City)",
     "name": "City Mayor's Endorsement for Medical / Financial Assistance to Partner Agencies",
     "office_name": "City Mayor's Office (Office of the Secretary to the Mayor / MAC)",
@@ -83,7 +83,7 @@
     }
   },
   {
-    "id": "batangas_cho_primary_care",
+    "id": 4,
     "governance_level": "City LGU (Batangas City)",
     "name": "Primary Care, Outpatient Consultations & Basic Health Services",
     "office_name": "Batangas City Health Office (CHO — Gusaling Pangkalusugan & Health Centers)",
@@ -108,7 +108,7 @@
     }
   },
   {
-    "id": "batangas_cho_maternal_tb_ncd_rabies",
+    "id": 5,
     "governance_level": "City LGU (Batangas City)",
     "name": "Maternal/Child Health, Immunization (EPI), TB-DOTS, NCD & Animal Bite Services",
     "office_name": "Batangas City Health Office (CHO)",
@@ -133,7 +133,7 @@
     }
   },
   {
-    "id": "batangas_cho_ambulance",
+    "id": 6,
     "governance_level": "City LGU (Batangas City)",
     "name": "City Health Office Ambulance Request / Patient Transport",
     "office_name": "Batangas City Health Office (CHO) & City Mayor's Office",
@@ -158,7 +158,7 @@
     }
   },
   {
-    "id": "batangas_cho_certificates_permits",
+    "id": 7,
     "governance_level": "City LGU (Batangas City)",
     "name": "Health Certificates, Medical Certificates & Death/Burial/Transfer Permits",
     "office_name": "Batangas City Health Office (CHO)",
@@ -185,7 +185,7 @@
     }
   },
   {
-    "id": "batangas_cswdo_medical_scsr",
+    "id": 8,
     "governance_level": "City LGU (Batangas City)",
     "name": "CSWDO Medical / Financial Assistance & Social Case Study Report (SCSR)",
     "office_name": "Batangas City Social Welfare and Development Office (CSWDO)",
@@ -212,7 +212,7 @@
     }
   },
   {
-    "id": "batangas_5th_district_congressional_gl",
+    "id": 9,
     "governance_level": "5th Congressional District",
     "name": "5th District Congressional Medical Assistance & Guarantee Letters (GL)",
     "office_name": "Office of the 5th District Representative (Lone District of Batangas City)",
@@ -241,7 +241,7 @@
     }
   },
   {
-    "id": "batmc_tertiary_specialty_care",
+    "id": 10,
     "governance_level": "Provincial (Batangas)",
     "name": "Tertiary & Specialty Hospital Care (OPD, ER, Z Benefits, Oncology, Psychiatry)",
     "office_name": "Batangas Medical Center (BatMC — Batangas City)",
@@ -268,7 +268,7 @@
     }
   },
   {
-    "id": "pgob_uhc_matatag_kalusugan",
+    "id": 11,
     "governance_level": "Provincial (Batangas)",
     "name": "Task Force Matatag na Kalusugan / Provincial UHC Integration (EO 01-2025 & RA 11223)",
     "office_name": "Provincial Government of Batangas (PGOB) — PHO",
@@ -293,7 +293,7 @@
     }
   },
   {
-    "id": "pgob_capitol_medical_assistance",
+    "id": 12,
     "governance_level": "Provincial (Batangas)",
     "name": "Provincial Capitol Medical & Hospitalization Financial Assistance",
     "office_name": "PGOB — Provincial Social Welfare and Development Office (PSWDO) & Governor's Office",
@@ -322,7 +322,7 @@
     }
   },
   {
-    "id": "pgob_poc_philhealth_enrollment",
+    "id": 13,
     "governance_level": "Provincial (Batangas)",
     "name": "Point-of-Care (POC) Hospital-Sponsored PhilHealth Enrollment",
     "office_name": "PGOB Provincial & District Hospitals (MSW Section)",
@@ -349,7 +349,7 @@
     }
   },
   {
-    "id": "pgob_pho_blood_missions",
+    "id": 14,
     "governance_level": "Provincial (Batangas)",
     "name": "Provincial Blood Services, Medical/Dental Missions & Public Health Supplies",
     "office_name": "Batangas Provincial Health Office (PHO)",
@@ -374,7 +374,7 @@
     }
   },
   {
-    "id": "philhealth_yakap_primary_care",
+    "id": 15,
     "governance_level": "National / PhilHealth",
     "name": "PhilHealth YAKAP (Primary Care Benefit Package)",
     "office_name": "PhilHealth & Accredited Primary Care Providers / Health Centers",
@@ -401,7 +401,7 @@
     }
   },
   {
-    "id": "philhealth_inpatient_nbb",
+    "id": 16,
     "governance_level": "National / PhilHealth",
     "name": "PhilHealth Inpatient Case Rates & No Balance Billing (NBB)",
     "office_name": "PhilHealth & Accredited Hospitals",
@@ -428,7 +428,7 @@
     }
   },
   {
-    "id": "philhealth_outpatient_packages",
+    "id": 17,
     "governance_level": "National / PhilHealth",
     "name": "PhilHealth Outpatient Packages (MCP, Hemodialysis 156 Sessions, TB-DOTS, Animal Bite, Mental Health)",
     "office_name": "PhilHealth & Accredited Hospitals / Birthing Homes / Dialysis & DOTS Clinics",
@@ -455,7 +455,7 @@
     }
   },
   {
-    "id": "philhealth_z_benefits",
+    "id": 18,
     "governance_level": "National / PhilHealth",
     "name": "PhilHealth Z Benefits (Catastrophic Illness Coverage)",
     "office_name": "PhilHealth & Z-Benefit Contracted Hospitals (including BatMC)",
@@ -482,7 +482,7 @@
     }
   },
   {
-    "id": "doh_maifip_malasakit_center",
+    "id": 19,
     "governance_level": "National (DOH / Inter-Agency)",
     "name": "DOH MAIFIP & Malasakit Center One-Stop Medical Assistance",
     "office_name": "DOH Region IV-A / Malasakit Center (at BatMC) & Partner Hospitals",
@@ -511,7 +511,7 @@
     }
   },
   {
-    "id": "dswd_aics_pcso_map",
+    "id": 20,
     "governance_level": "National (DSWD / PCSO)",
     "name": "DSWD AICS (Medical Aid) & PCSO Medical Access Program (MAP)",
     "office_name": "DSWD Region IV-A / Batangas SWAD & PCSO Batangas Branch / Online Portal",
@@ -540,7 +540,7 @@
     }
   },
   {
-    "id": "batangas_osca_outpatient_checkups",
+    "id": 21,
     "governance_level": "City LGU (Batangas City)",
     "name": "Scheduled Outpatient Check-Ups (OSCA Senior Citizen Clinic)",
     "office_name": "OSCA Office Clinic (Plaza Mabini)",

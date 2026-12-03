@@ -2,14 +2,13 @@ from typing import List, Literal, Optional
 from pydantic import BaseModel, Field
 
 class AskRequest(BaseModel):
-    query: str = Field(..., min_length=2, example="kailangan ng tatay ko ng dialysis")
+    query: str = Field(..., min_length=2)
     lang: Literal["en", "tl"] = "en"
-    eligible_program_ids: Optional[List[str]] = None
-    barangay: Optional[str] = None
+    eligible_program_ids: Optional[List[int]] = None
     top_k: int = Field(default=3, ge=1, le=5)
 
 class ProgramMatch(BaseModel):
-    id: str
+    id: int
     name: str
     score: float
     summary: str
