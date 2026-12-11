@@ -4,7 +4,7 @@ Here are the setup and run instructions for anyone cloning **`gabay-ai-engine`**
 
 ```bash
 git clone <your-repo-url>
-cd gabay-ai-engine
+cd GABAY-ALGS
 
 ```
 
