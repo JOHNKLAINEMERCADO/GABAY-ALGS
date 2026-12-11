@@ -1,0 +1,3410 @@
+[
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7907644445,
+    "lon":121.0616696683,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Philippine Red Cross",
+    "amenity":"hospital",
+    "lat":13.7658042265,
+    "lon":121.0652490763,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Batangas Medical Center",
+    "amenity":"hospital",
+    "lat":13.7670245478,
+    "lon":121.0667793603,
+    "address":"Batangas City, Batangas",
+    "hospital_level":"Level 3",
+    "supported_programs":[
+      "DOH Licensed",
+      "DOH MAIFIP",
+      "DSWD AICS",
+      "Malasakit Center",
+      "PCSO MAP",
+      "PhilHealth Inpatient",
+      "PhilHealth Outpatient",
+      "PhilHealth Z-Benefits"
+    ],
+    "accredited_services":[
+      "Assistance to Individuals in Crisis Situation",
+      "Catastrophic \/ Z-Benefit Care",
+      "Inpatient Confinement",
+      "Level 2",
+      "Level 3",
+      "Licensed Health Facility",
+      "Medical Access Program",
+      "Medical Assistance to Indigent Patients",
+      "One-Stop Medical Financial Assistance",
+      "Screening (Drug testing)",
+      "TB-DOTS"
+    ]
+  },
+  {
+    "name":"Louella Grace Lira-Roces, M.D.",
+    "amenity":"hospital",
+    "lat":13.7561915247,
+    "lon":121.0563739819,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Farmacia Dalawampu",
+    "amenity":"pharmacy",
+    "lat":13.7918511583,
+    "lon":121.0094270261,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Norma's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7919963328,
+    "lon":121.0092168917,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.7535335394,
+    "lon":121.0683817288,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7538801311,
+    "lon":121.068709545,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.7537433384,
+    "lon":121.0699064808,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Watsons",
+    "amenity":"pharmacy",
+    "lat":13.7926328546,
+    "lon":121.0712935181,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dermacare",
+    "amenity":"clinic",
+    "lat":13.7719161427,
+    "lon":121.065638751,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cantos Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7716103709,
+    "lon":121.0658541659,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.7751427563,
+    "lon":121.0665813798,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7574287774,
+    "lon":121.0568654967,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Lucy St. Joseph Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7921659826,
+    "lon":121.0100800601,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Saver Drug",
+    "amenity":"pharmacy",
+    "lat":13.7923387336,
+    "lon":121.0097264276,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"JMJ Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7923163539,
+    "lon":121.0094130283,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Southstar Drug",
+    "amenity":"pharmacy",
+    "lat":13.7956405329,
+    "lon":121.0005412867,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Lat Women's Clinic",
+    "amenity":"clinic",
+    "lat":13.7618750418,
+    "lon":121.0570758825,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Zia Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7564727375,
+    "lon":121.0587686917,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Sofia Roselyn E. Taylan",
+    "amenity":"dentist",
+    "lat":13.7575059748,
+    "lon":121.0577071236,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Martin Jonathan M. Salwen",
+    "amenity":"clinic",
+    "lat":13.7598520694,
+    "lon":121.0581761749,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Reynaldo D. Gonzales, M.D.",
+    "amenity":"doctors",
+    "lat":13.7575088246,
+    "lon":121.0572004376,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Glenda C. Gonzales-Racelis",
+    "amenity":"dentist",
+    "lat":13.757508657,
+    "lon":121.0572159441,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7564476757,
+    "lon":121.0579267295,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Mayglenne Manalo-Mendoza",
+    "amenity":"dentist",
+    "lat":13.761996747,
+    "lon":121.0570761339,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Cesar S. Macatangay\/Dr, Cecile C. Macatangay\/Dr. Rose Mae C. Macatangay",
+    "amenity":"dentist",
+    "lat":13.7594237542,
+    "lon":121.0584533645,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Luna-Lacsamana Maternity and Lying-in Clinic",
+    "amenity":"clinic",
+    "lat":13.7579114912,
+    "lon":121.0579243825,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed",
+      "PhilHealth Outpatient"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility",
+      "Maternity & Birthing"
+    ]
+  },
+  {
+    "name":"Dr. Tess B. Melo",
+    "amenity":"dentist",
+    "lat":13.7555561764,
+    "lon":121.0571917204,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BriteSmile Ortho-dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7593165497,
+    "lon":121.0585929231,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Alfredo M. Abarintos, M.D.",
+    "amenity":"clinic",
+    "lat":13.7599111619,
+    "lon":121.0583452379,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Jocelyn Atienza-Mercado, M.D.",
+    "amenity":"doctors",
+    "lat":13.756114495,
+    "lon":121.0569851903,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Avenue Medical Clinic",
+    "amenity":"doctors",
+    "lat":13.7560919477,
+    "lon":121.0569871181,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Noriel E. Racelis",
+    "amenity":"dentist",
+    "lat":13.7575004427,
+    "lon":121.0572159441,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Sheila Marie L. Nicolas-Salwen",
+    "amenity":"clinic",
+    "lat":13.759851818,
+    "lon":121.0581704752,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Herminia L. Nicolas, M.D.",
+    "amenity":"clinic",
+    "lat":13.7598516504,
+    "lon":121.058165949,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Clinica Genesio",
+    "amenity":"clinic",
+    "lat":13.7598503931,
+    "lon":121.0581490175,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Health Protect",
+    "amenity":"unknown",
+    "lat":13.7610521903,
+    "lon":121.0574876854,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Edralin Mendoza-Vidal",
+    "amenity":"doctors",
+    "lat":13.7596813301,
+    "lon":121.0581336787,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mortilla-Macabidang Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7592799207,
+    "lon":121.0581591597,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Evelyn G. Abarintos, M.D.",
+    "amenity":"clinic",
+    "lat":13.7599129221,
+    "lon":121.0583652707,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7569534397,
+    "lon":121.0560510272,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"R.D. Acorda Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7571887197,
+    "lon":121.0591125173,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. B.S. Fontanilla",
+    "amenity":"doctors",
+    "lat":13.7560879244,
+    "lon":121.0568629821,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Umis Dental Care Clinic by Dr. Cyril Cusi Burog",
+    "amenity":"dentist",
+    "lat":13.7616830962,
+    "lon":121.0575302655,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Gonda-Aclan, M.D. Skin Clinic",
+    "amenity":"clinic",
+    "lat":13.7592665935,
+    "lon":121.0581585729,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Jelyn Mandigma, M.D.",
+    "amenity":"clinic",
+    "lat":13.7599053784,
+    "lon":121.0582717286,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ambida Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7581654629,
+    "lon":121.0582693817,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Teresa S. Hernandez",
+    "amenity":"clinic",
+    "lat":13.756612883,
+    "lon":121.0590205678,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.7561870823,
+    "lon":121.0563271271,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Health Care Specialist Inc.",
+    "amenity":"unknown",
+    "lat":13.759758276,
+    "lon":121.0586312284,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Lacsamana Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7568499232,
+    "lon":121.0583017358,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Annie Emilia L. Lacsamana, M.D. FPOGS",
+    "amenity":"doctors",
+    "lat":13.7579110721,
+    "lon":121.0579146595,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Joahnna B. Villena-Hermida, MD",
+    "amenity":"doctors",
+    "lat":13.7563168341,
+    "lon":121.0608298855,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Shalom Laboratory",
+    "amenity":"clinic",
+    "lat":13.7548777452,
+    "lon":121.0603373648,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Apple Casem, MD",
+    "amenity":"doctors",
+    "lat":13.7551032184,
+    "lon":121.060179366,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Alfie C. Mulsid",
+    "amenity":"doctors",
+    "lat":13.7566725621,
+    "lon":121.0615409223,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Farmacia Caringal",
+    "amenity":"pharmacy",
+    "lat":13.7565810317,
+    "lon":121.06136507,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cantos-Solomon Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7547700377,
+    "lon":121.0607942624,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Opulencia Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7549919905,
+    "lon":121.060209457,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Aaron's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7563765971,
+    "lon":121.0598214587,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Angelita Babao Villena, M.D., FPOGS",
+    "amenity":"doctors",
+    "lat":13.756292359,
+    "lon":121.0608285444,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Comia Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7573841857,
+    "lon":121.0607996268,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ablog-Santos Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7577918815,
+    "lon":121.0595853405,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cecilia Abjelina, MD",
+    "amenity":"doctors",
+    "lat":13.7551054815,
+    "lon":121.0601906815,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Hernandez-Macatangay Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7569989534,
+    "lon":121.0596115758,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Delfin Pascual, MD",
+    "amenity":"doctors",
+    "lat":13.7550676791,
+    "lon":121.060196968,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Malaluan-Ilumin Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7600865951,
+    "lon":121.061061226,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Our Lady of All Grace Medical Clinic",
+    "amenity":"doctors",
+    "lat":13.756367377,
+    "lon":121.0596692433,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Neo+ology",
+    "amenity":"doctors",
+    "lat":13.7555226488,
+    "lon":121.0599810501,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Stop and Smile Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7595087467,
+    "lon":121.0616078937,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Kiddie Friends Clinic",
+    "amenity":"clinic",
+    "lat":13.756111729,
+    "lon":121.0599804634,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"San Paulo Health Clinic\/Diagnostic Center",
+    "amenity":"clinic",
+    "lat":13.7594448766,
+    "lon":121.0618873464,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BAFEMPCO Drugstore",
+    "amenity":"pharmacy",
+    "lat":13.7555233194,
+    "lon":121.0600078722,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Teofista B. Bayer-Mulsid",
+    "amenity":"doctors",
+    "lat":13.7566999709,
+    "lon":121.0615504777,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cristina May Mangubat, MD",
+    "amenity":"doctors",
+    "lat":13.7550647455,
+    "lon":121.0601861553,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Arago Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7600887744,
+    "lon":121.0628523549,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"MDM Hernandez Oral Care Clinic",
+    "amenity":"dentist",
+    "lat":13.7551141987,
+    "lon":121.0573223943,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Watsons",
+    "amenity":"pharmacy",
+    "lat":13.7573934896,
+    "lon":121.0562838765,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.7903753566,
+    "lon":121.0088967869,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Veulah's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7821953735,
+    "lon":121.0309019649,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"KML Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7876178781,
+    "lon":121.0210077988,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Jen's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7881208761,
+    "lon":121.0202191455,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7874602983,
+    "lon":121.0215395467,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Pambatang Klinik",
+    "amenity":"hospital",
+    "lat":13.7873080829,
+    "lon":121.0217587335,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Almar Drug",
+    "amenity":"pharmacy",
+    "lat":13.79103518,
+    "lon":121.0100563393,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7570821857,
+    "lon":121.0561079403,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.75601123,
+    "lon":121.0561515262,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dental Bay",
+    "amenity":"dentist",
+    "lat":13.7553081559,
+    "lon":121.0574426746,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.758458578,
+    "lon":121.0568861162,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7663802309,
+    "lon":121.0650547838,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7572797472,
+    "lon":121.0561295656,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Southstar Drug",
+    "amenity":"pharmacy",
+    "lat":13.7576028696,
+    "lon":121.0561189206,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.7576191304,
+    "lon":121.0572402516,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.75058378,
+    "lon":121.0563846269,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Jose B. Beredo, MD",
+    "amenity":"dentist",
+    "lat":13.781940396,
+    "lon":121.0680169483,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7442109352,
+    "lon":121.0701612906,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Farmacia ni Dok",
+    "amenity":"pharmacy",
+    "lat":13.7575275162,
+    "lon":121.0574244858,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Orlando G. Argente",
+    "amenity":"dentist",
+    "lat":13.7575403406,
+    "lon":121.0575207939,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Safemed Drugstore",
+    "amenity":"pharmacy",
+    "lat":13.7559158439,
+    "lon":121.058906071,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7573695174,
+    "lon":121.0567285364,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7645897726,
+    "lon":121.0560900869,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Botika Xpres",
+    "amenity":"pharmacy",
+    "lat":13.756681866,
+    "lon":121.0560908412,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Grace Zaraspe-Biscocho",
+    "amenity":"dentist",
+    "lat":13.7606615937,
+    "lon":121.0575340373,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.8981367918,
+    "lon":121.0509586857,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cuevas Drug Store",
+    "amenity":"pharmacy",
+    "lat":13.8984215251,
+    "lon":121.0509885253,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Leona Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7596729482,
+    "lon":121.057893118,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7746493975,
+    "lon":121.0661858378,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Datingaling Clinic",
+    "amenity":"dentist",
+    "lat":13.7694075229,
+    "lon":121.0661880171,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Roldan F. Ramirez",
+    "amenity":"dentist",
+    "lat":13.755416953,
+    "lon":121.0520722216,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Labac Health Center",
+    "amenity":"clinic",
+    "lat":13.8964403784,
+    "lon":121.0596960654,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility"
+    ]
+  },
+  {
+    "name":"TB Dots Center",
+    "amenity":"clinic",
+    "lat":13.8660330968,
+    "lon":121.0063469281,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Muzon Health Center",
+    "amenity":"clinic",
+    "lat":13.8494832805,
+    "lon":120.9903195558,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility"
+    ]
+  },
+  {
+    "name":"Infirmary",
+    "amenity":"clinic",
+    "lat":13.7850316419,
+    "lon":121.074053595,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"C.C. Burog Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7727055503,
+    "lon":121.0490835702,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Luis P. Panaligan, D.M.D.",
+    "amenity":"dentist",
+    "lat":13.7603150858,
+    "lon":121.0576510487,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7560498705,
+    "lon":121.0572487173,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Watsons",
+    "amenity":"pharmacy",
+    "lat":13.7561873337,
+    "lon":121.0577659646,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Lizelle Lira-Buenafe, MD, FPDS, FAAD",
+    "amenity":"doctors",
+    "lat":13.7561808797,
+    "lon":121.0563178232,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7563853981,
+    "lon":121.0574394894,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"AZ Smiles Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7561757667,
+    "lon":121.0579417331,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Neo's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7562727453,
+    "lon":121.0569183865,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Botika Xpres",
+    "amenity":"pharmacy",
+    "lat":13.7561640321,
+    "lon":121.0571800695,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Macaraig Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7562226216,
+    "lon":121.057682397,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ablog Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7578615351,
+    "lon":121.0589939972,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Melvin Wangyu Torino",
+    "amenity":"doctors",
+    "lat":13.7579002595,
+    "lon":121.0571308678,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Geovie Vergara-de Guzman",
+    "amenity":"dentist",
+    "lat":13.759362231,
+    "lon":121.0589863697,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Clarin Dental Clinic and Supply",
+    "amenity":"dentist",
+    "lat":13.7576984232,
+    "lon":121.0586715454,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Guia's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7661669953,
+    "lon":121.0655968414,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cantos Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7979035629,
+    "lon":121.0708809608,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Skydent Dental Services",
+    "amenity":"dentist",
+    "lat":13.757328949,
+    "lon":121.0582777636,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Arjay P. Sulit",
+    "amenity":"dentist",
+    "lat":13.7576073958,
+    "lon":121.057965873,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Cantos Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.797534843,
+    "lon":121.0702561738,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Marie Marjorie B. Montalbo, DMD",
+    "amenity":"dentist",
+    "lat":13.7564951172,
+    "lon":121.0584605729,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Del Mundo-Balitaan Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7548425412,
+    "lon":121.0616181196,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Maria Regina Theresa Atienza-Blando, MD, DPPS",
+    "amenity":"doctors",
+    "lat":13.7540019201,
+    "lon":121.0559929406,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Javillo's Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7664841665,
+    "lon":121.0656620526,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Joeanne Pharmacy and Medical Supplies",
+    "amenity":"pharmacy",
+    "lat":13.7976806881,
+    "lon":121.0706319345,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"911 Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7578506386,
+    "lon":121.0591107571,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Tolentino Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7685635491,
+    "lon":121.065262152,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Smiles N' More Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7634604788,
+    "lon":121.0619270766,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Marie dela Roca",
+    "amenity":"dentist",
+    "lat":13.7575632232,
+    "lon":121.057787087,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Batangas Clinical Laboratory",
+    "amenity":"clinic",
+    "lat":13.7535379818,
+    "lon":121.0558239614,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility",
+      "Screening (Drug testing)"
+    ]
+  },
+  {
+    "name":"Batangas Clinical Laboratory",
+    "amenity":"unknown",
+    "lat":13.7535376465,
+    "lon":121.0558127297,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"St. John Women's Clinic",
+    "amenity":"hospital",
+    "lat":13.8437011922,
+    "lon":121.1972144304,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility"
+    ]
+  },
+  {
+    "name":"Botika Express",
+    "amenity":"pharmacy",
+    "lat":13.7665459411,
+    "lon":121.0656846,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dimaandal Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.754313224,
+    "lon":121.0654158761,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"RxDent Clinic",
+    "amenity":"dentist",
+    "lat":13.7717993828,
+    "lon":121.0656238312,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Berberabe-Pastor Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7525552875,
+    "lon":121.0554575884,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Lovely Cabral, Dr. Ana Padre Juan",
+    "amenity":"dentist",
+    "lat":13.7694197605,
+    "lon":121.0656051395,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Bea P. Cantos-Sampaga",
+    "amenity":"dentist",
+    "lat":13.7640476311,
+    "lon":121.0632414428,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"J. Ramos Drug Testing Center",
+    "amenity":"clinic",
+    "lat":13.7641024487,
+    "lon":121.0629488306,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"EBD Batangas City Health Laboratory",
+    "amenity":"clinic",
+    "lat":13.7560292511,
+    "lon":121.0583513567,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Batangas Social Hygiene Clinic",
+    "amenity":"clinic",
+    "lat":13.7560245572,
+    "lon":121.0582436492,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.766213431,
+    "lon":121.0654597973,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Fix Me Dent Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7979575424,
+    "lon":121.0705348721,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Botika ni Angelie",
+    "amenity":"pharmacy",
+    "lat":13.7981688502,
+    "lon":121.0707252251,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Doctor Joy",
+    "amenity":"dentist",
+    "lat":13.7583344421,
+    "lon":121.0616184549,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Jing A. Paras",
+    "amenity":"dentist",
+    "lat":13.7612281265,
+    "lon":121.0635791497,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"CT Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7564866515,
+    "lon":121.05594969,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Donalyne Macaraig-Perez",
+    "amenity":"dentist",
+    "lat":13.7560177678,
+    "lon":121.0548874514,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Luneta-Panopio Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7562206937,
+    "lon":121.0548419377,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dental Spot Clinic",
+    "amenity":"dentist",
+    "lat":13.7591342433,
+    "lon":121.0578969737,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Doc Idol Ko! Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7604564885,
+    "lon":121.0569916444,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Rosalie Coronel-Gomez",
+    "amenity":"dentist",
+    "lat":13.7610126278,
+    "lon":121.0571506491,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Elnora S. Macatangay, M.D.",
+    "amenity":"doctors",
+    "lat":13.75627987,
+    "lon":121.0569091664,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Romeo Z. Roque Jr., M.D., D.P.B.P.",
+    "amenity":"doctors",
+    "lat":13.7562748408,
+    "lon":121.0568960907,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ben Venus H. Macatangay., M.D.",
+    "amenity":"doctors",
+    "lat":13.7562760981,
+    "lon":121.0569093341,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Alberto G. Maranan\/Dr. Jonalyn S. Maranan",
+    "amenity":"dentist",
+    "lat":13.7562859887,
+    "lon":121.0569452924,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Belina DL. Ato-Antinero, M.D., DPOGS",
+    "amenity":"doctors",
+    "lat":13.7562806243,
+    "lon":121.0569445381,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Allan O. Antinero, M.D., FPCP, DPCCP",
+    "amenity":"doctors",
+    "lat":13.756278445,
+    "lon":121.0569263493,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Rhomar B. Burog",
+    "amenity":"dentist",
+    "lat":13.754477677,
+    "lon":121.0559852292,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Paula Margarita A. Bahala, Optometrist",
+    "amenity":"doctors",
+    "lat":13.7548391884,
+    "lon":121.0560392925,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Paulo Rey A. Bahala",
+    "amenity":"dentist",
+    "lat":13.7548528509,
+    "lon":121.056039544,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Maryrose B. Burog-Alea",
+    "amenity":"doctors",
+    "lat":13.7544897469,
+    "lon":121.0559842234,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mary Anne F. Arellano, M.D.",
+    "amenity":"doctors",
+    "lat":13.7538452624,
+    "lon":121.0559604188,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Darbene Lester C. Sanchez, M.D.",
+    "amenity":"doctors",
+    "lat":13.7538273251,
+    "lon":121.0559617599,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Aristotle R. Arellano, M.D.",
+    "amenity":"doctors",
+    "lat":13.7538492857,
+    "lon":121.0559604188,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Eleanor A. Gamo, Ob-gyne",
+    "amenity":"doctors",
+    "lat":13.7538497886,
+    "lon":121.0559733269,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Rhomar B. Burog",
+    "amenity":"dentist",
+    "lat":13.7534866845,
+    "lon":121.0559396317,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Joy Malaluan-Cruz\/Dr. Benny K. Cruz",
+    "amenity":"doctors",
+    "lat":13.7535302704,
+    "lon":121.0565739741,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Clinic for the Sick Children",
+    "amenity":"clinic",
+    "lat":13.7544024913,
+    "lon":121.0575817303,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Linabelle Panopio-de Chavez",
+    "amenity":"clinic",
+    "lat":13.7643923788,
+    "lon":121.058962146,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"CityLab 2",
+    "amenity":"clinic",
+    "lat":13.7663326217,
+    "lon":121.065638751,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Cristina May R. Mangubat, MD",
+    "amenity":"doctors",
+    "lat":13.7590945969,
+    "lon":121.0722628852,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Flickinger Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7584054368,
+    "lon":121.071457552,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7602629503,
+    "lon":121.0731707291,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Millete S. Arellano, OB-Gyne",
+    "amenity":"doctors",
+    "lat":13.7590560401,
+    "lon":121.0722179582,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Smiles & More",
+    "amenity":"dentist",
+    "lat":13.7590756538,
+    "lon":121.072246792,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Green Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7666808898,
+    "lon":121.065709578,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"JV Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7665675665,
+    "lon":121.0656921437,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dra. Rhea L. Evangelista",
+    "amenity":"dentist",
+    "lat":13.7549690241,
+    "lon":121.0574755316,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"St. Helena Medical Clinic",
+    "amenity":"clinic",
+    "lat":13.7579937177,
+    "lon":121.0709760954,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dermacare",
+    "amenity":"clinic",
+    "lat":13.753663878,
+    "lon":121.0693325719,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Botikang Batangan",
+    "amenity":"pharmacy",
+    "lat":13.7714490192,
+    "lon":121.0648905823,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Santa Filomena Children's Clinic",
+    "amenity":"clinic",
+    "lat":13.752351691,
+    "lon":121.0550363978,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"MedRx Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7610367676,
+    "lon":121.0736059176,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Bauan Children's Clinic",
+    "amenity":"clinic",
+    "lat":13.7933044965,
+    "lon":121.0064869897,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Merced C. Linatoc\/Dr. Eryl C. Linatoc",
+    "amenity":"dentist",
+    "lat":13.7911016485,
+    "lon":121.0080380609,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"3R-OneJ Drug Store\/Medical Supply",
+    "amenity":"pharmacy",
+    "lat":13.7920276812,
+    "lon":121.0093965998,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7919768868,
+    "lon":121.0094086697,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Jon Jhai Botica",
+    "amenity":"pharmacy",
+    "lat":13.7918863623,
+    "lon":121.0094200691,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ilagan Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7923623706,
+    "lon":121.0084524622,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Pathologists Diagnostic Center",
+    "amenity":"clinic",
+    "lat":13.7923666453,
+    "lon":121.0084846487,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7917619748,
+    "lon":121.0100858436,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Salazar-Esguerra Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7933795983,
+    "lon":121.0091839509,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Elite Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.7907714853,
+    "lon":121.0097177943,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"BP Generic Express",
+    "amenity":"pharmacy",
+    "lat":13.7905493649,
+    "lon":121.0093868767,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Corinthian Drug",
+    "amenity":"pharmacy",
+    "lat":13.7912917501,
+    "lon":121.0093301313,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"MacroCare Clinical Laboratory",
+    "amenity":"clinic",
+    "lat":13.7905624407,
+    "lon":121.0088628402,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility"
+    ]
+  },
+  {
+    "name":"Ambida Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7905839822,
+    "lon":121.0087300708,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7922620392,
+    "lon":121.0091752337,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Neil Albert H. Matibag",
+    "amenity":"dentist",
+    "lat":13.7922113287,
+    "lon":121.0091833641,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Clinika Med",
+    "amenity":"clinic",
+    "lat":13.7909616707,
+    "lon":121.0075498988,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7904679766,
+    "lon":121.0085543861,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.7651187545,
+    "lon":121.055364717,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Candava Skin & Laser Center",
+    "amenity":"clinic",
+    "lat":13.764910548,
+    "lon":121.0558457544,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mu\u00f1oz-Mauleon Children's Diseases & Well-Baby Clinic",
+    "amenity":"clinic",
+    "lat":13.8781263391,
+    "lon":121.1002269259,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Tomas R. Husmillo",
+    "amenity":"dentist",
+    "lat":13.8785235575,
+    "lon":121.100213431,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"TGP",
+    "amenity":"pharmacy",
+    "lat":13.8781553405,
+    "lon":121.1005106533,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Arin Abbie Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.8786725877,
+    "lon":121.100430187,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.8782972461,
+    "lon":121.1003804823,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Fourthwatchers Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.8861865448,
+    "lon":121.1046713462,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Lucky Brothers Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.8786449275,
+    "lon":121.1011414753,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Clet-Galabit Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.8442070401,
+    "lon":121.1996704957,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Toreja Maternity Clinic",
+    "amenity":"clinic",
+    "lat":13.8219563561,
+    "lon":121.1360571312,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+      "DOH Licensed"
+    ],
+    "accredited_services":[
+      "Licensed Health Facility"
+    ]
+  },
+  {
+    "name":"Javelosa Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.820234797,
+    "lon":121.1335995572,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Dr. Lily Co-Austria",
+    "amenity":"clinic",
+    "lat":13.8198025423,
+    "lon":121.1334919335,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Farmacia Chua Villanueva",
+    "amenity":"pharmacy",
+    "lat":13.8179261694,
+    "lon":121.1334204359,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"De Chavez Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.820186182,
+    "lon":121.1338086856,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Generika",
+    "amenity":"pharmacy",
+    "lat":13.8194268654,
+    "lon":121.1336766707,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Hero Drug House",
+    "amenity":"pharmacy",
+    "lat":13.8181092302,
+    "lon":121.1334599985,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Mercury Drug",
+    "amenity":"pharmacy",
+    "lat":13.7635787474,
+    "lon":121.0564718825,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Ambida-Alava Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7624859987,
+    "lon":121.0568741301,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"South Star Drug",
+    "amenity":"pharmacy",
+    "lat":13.7716820361,
+    "lon":121.050495837,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Smiling Sunrise Dental Clinic",
+    "amenity":"dentist",
+    "lat":13.7768238308,
+    "lon":121.0665368719,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Rowena Abante-Canlas, M.D.",
+    "amenity":"doctors",
+    "lat":13.7953826217,
+    "lon":121.0018206166,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"John Alexis Canlas, M.D.",
+    "amenity":"doctors",
+    "lat":13.7953940211,
+    "lon":121.0018280765,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Maria Christine Maylas-Villanueva",
+    "amenity":"doctors",
+    "lat":13.7954158979,
+    "lon":121.0017823951,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Batangas MC OPD",
+    "amenity":"hospital",
+    "lat":13.7661446994,
+    "lon":121.0660160204,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Tita Mangge Medical Mission House",
+    "amenity":"doctors",
+    "lat":13.8847048758,
+    "lon":121.0797158221,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  },
+  {
+    "name":"Healthybots Pharmacy",
+    "amenity":"pharmacy",
+    "lat":13.8440359654,
+    "lon":121.1972557532,
+    "address":"Batangas City, Batangas",
+    "hospital_level":null,
+    "supported_programs":[
+
+    ],
+    "accredited_services":[
+
+    ]
+  }
+]

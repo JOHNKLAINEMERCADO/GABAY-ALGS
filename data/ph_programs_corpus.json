@@ -24,7 +24,9 @@
         "Barangay Clearance / Certificate of Indigency (Batangas City)",
         "Medical Certificate / Referral o Bill mula sa Ospital o Klinika"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 2,
@@ -53,7 +55,9 @@
         "Barangay Clearance / Certificate of Indigency (Batangas City)",
         "Valid Government IDs (Pasyente at Kinatawan)"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 3,
@@ -80,7 +84,9 @@
         "Barangay Clearance (mula sa barangay sa Batangas City)",
         "Nasagutang Request / Recommendation Form at Valid ID"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 4,
@@ -105,7 +111,9 @@
         "Valid Government ID o Katibayan ng Paninirahan sa Batangas City",
         "CHO / Health Center Patient Record"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 5,
@@ -130,7 +138,9 @@
         "Valid ID / Katibayan ng Paninirahan",
         "Maternal/Baby Book, TB/Animal Bite Card, o Reseta/Lab Result ng Doktor (kung naaangkop)"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 6,
@@ -155,7 +165,9 @@
         "Referral Letter mula sa City Mayor",
         "Medical Certificate / Doctor's Order at Valid ID"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 7,
@@ -182,7 +194,9 @@
         "Chest X-ray / Fecalysis / lumang sertipiko (para sa non-food health cert)",
         "Barangay Cert. of home death o hospital record (para sa death/burial/transfer permit)"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 8,
@@ -209,7 +223,9 @@
         "Hospital Bill / Statement of Account, Reseta, o Quotation ng Laboratoryo/Procedure",
         "Barangay Certificate of Indigency (Batangas City) at Valid IDs"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 9,
@@ -238,7 +254,9 @@
         "Barangay Certificate of Indigency (Batangas City)",
         "Valid IDs ng Pasyente at Kinatawan"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 10,
@@ -265,7 +283,9 @@
         "PhilHealth MDR / PIN (kung miyembro)",
         "Clinical Abstract / Referral / OPD o ER Intake"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth Z-Benefits",
+    "has_facility_list": true
   },
   {
     "id": 11,
@@ -290,7 +310,9 @@
         "Valid Government ID o Katibayan ng Paninirahan",
         "PhilHealth PIN / MDR"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 12,
@@ -319,7 +341,9 @@
         "Barangay Certificate of Indigency at Batangas City CSWDO SCSR",
         "Valid IDs (Pasyente at Kinatawan) + Katibayan ng Relasyon"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 13,
@@ -346,7 +370,9 @@
         "Valid ID o Birth Certificate",
         "Barangay Certificate of Indigency"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth Inpatient",
+    "has_facility_list": true
   },
   {
     "id": 14,
@@ -371,7 +397,9 @@
         "Official Hospital Blood Request Form (para sa dugo)",
         "Valid ID / Reseta (para sa missions o supplies)"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   },
   {
     "id": 15,
@@ -398,7 +426,9 @@
         "Valid Government ID",
         "YAKAP / Primary Care Registration sa accredited na pasilidad"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth YAKAP",
+    "has_facility_list": true
   },
   {
     "id": 16,
@@ -425,7 +455,9 @@
         "Nasagutang PhilHealth Claim Signature Form (CSF) at Member Empowerment (ME) Form",
         "Valid Government ID (at Birth/Marriage Cert kung dependent)"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth Inpatient",
+    "has_facility_list": true
   },
   {
     "id": 17,
@@ -452,7 +484,9 @@
         "Valid Government ID",
         "Prenatal/Maternal Record, Dialysis Chart/Reseta, o TB/Animal Bite Card"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth Outpatient",
+    "has_facility_list": true
   },
   {
     "id": 18,
@@ -479,7 +513,9 @@
         "Clinical Abstract ng Espesyalista, Biopsy/Lab/Imaging Confirmation",
         "Pre-Authorization Checklist at Approval mula sa contracted hospital"
       ]
-    }
+    },
+    "facility_program_tag": "PhilHealth Z-Benefits",
+    "has_facility_list": true
   },
   {
     "id": 19,
@@ -508,7 +544,9 @@
         "Hospital Bill, Reseta, o Quotation ng Laboratoryo/Procedure",
         "Barangay Certificate of Indigency at Valid IDs"
       ]
-    }
+    },
+    "facility_program_tag": "Malasakit Center",
+    "has_facility_list": true
   },
   {
     "id": 20,
@@ -537,7 +575,9 @@
         "Hospital Bill, Reseta, o Price Quotation",
         "Barangay Certificate of Indigency, CSWDO SCSR (kung kinakailangan) at Valid IDs"
       ]
-    }
+    },
+    "facility_program_tag": "DSWD AICS",
+    "has_facility_list": true
   },
   {
     "id": 21,
@@ -560,6 +600,8 @@
       "tl": [
         "Valid Batangas City Senior Citizen ID"
       ]
-    }
+    },
+    "facility_program_tag": null,
+    "has_facility_list": false
   }
 ]

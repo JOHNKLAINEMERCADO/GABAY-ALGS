@@ -87,6 +87,8 @@ def ask_gabay(req: AskRequest):
             summary=programs[idx]["summary"][req.lang],
             required_documents=programs[idx]["required_documents"][req.lang],
             office_name=programs[idx]["office_name"],
+            has_facility_list=programs[idx].get("has_facility_list", False),
+            facility_program_tag=programs[idx].get("facility_program_tag"),
         )
         for idx, score in zip(top_indices, top_scores)
     ]

@@ -38,6 +38,8 @@ pip install -r requirements.txt
 *(Skip this step if `models/program_embeddings.npy` and `models/facility_knn.joblib` are already committed to the repo. Note: The first run downloads the ~470 MB multilingual Sentence-BERT model.)*
 
 ```bash
+python scripts/enrich_facilities.py
+python scripts/add_facility_flags.py
 python src/build_guide_embeddings.py
 python src/build_facility_knn.py
 
@@ -46,7 +48,7 @@ python src/build_facility_knn.py
 ### 5. Start the API Server
 
 ```bash
-python -m uvicorn app.main:app --reload --port 8000
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 ```
 
