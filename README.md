@@ -52,14 +52,6 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 ```
 
-### 6. Verify It Works
-
-* **Interactive Swagger Docs:** Open `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)` in your browser.
-* **Health Check:** Open `[http://127.0.0.1:8000/health](http://127.0.0.1:8000/health)` (if added).
-* **Run Automated Tests:**
-```bash
-pytest -v
-
 ```
 
 Start the API server before running the `curl` tests:
